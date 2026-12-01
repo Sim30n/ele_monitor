@@ -54,6 +54,14 @@ cd web_app
 venv/bin/python ensto_e.py
 ```
 
+## SIL tests
+
+```bash
+make -C sil test   # runs both .ino sketches natively against host stubs + real ArduinoJson
+```
+
+See `sil/README.md`. Run after any change to `ele_monitor2.ino` or `pulse_sensor.ino`; CI runs it via `.github/workflows/sil.yml`.
+
 ## Monitoring running services
 
 ```bash

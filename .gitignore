@@ -5,3 +5,6 @@ __pycache__/
 arduino_secrets.h
 build_secrets.sh
 web_app/price_history.json
+sil/build/
+sil/.deps/
+.pytest_cache/
